@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "IBM Plex Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #0c1d3a; --color-navy-2: #15294d; --color-navy-3: #23406f;
+  --color-azul: #1f6fd0; --color-serie: #257de0; --color-azul-claro: #e8f1fc;
+  --color-fundo: #f4f6f9; --color-linha: #e1e6ee; --color-tinta: #14213a; --color-cinza: #566379;
+  --color-critico: #c22f2f; --color-critico-claro: #fdeceb; --color-alerta: #b4540a; --color-alerta-claro: #fff1e4; --color-laranja: #f47230;
+  --color-ok: #0b7547; --color-ok-claro: #e5f5ed;
+}
+html { background: var(--color-fundo); color: var(--color-tinta); }
+body { font-family: var(--font-sans); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+button, select, [role="button"], summary { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--color-serie); outline-offset: 2px; border-radius: 4px; }
+.num { font-variant-numeric: tabular-nums; }
+.recharts-surface:focus, .recharts-wrapper *:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
